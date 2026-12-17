@@ -565,3 +565,8 @@ function prompt {
 [v1.1-readme]:       https://github.com/dahlbyk/posh-git/blob/v1.1.0/README.md
 
 [wiki-custom-prompt]: https://github.com/dahlbyk/posh-git/wiki/Customizing-Your-PowerShell-Prompt
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) ([VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension)) — lightweight See also for commercial script shops.
+
